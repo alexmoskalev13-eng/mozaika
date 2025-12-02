@@ -1,0 +1,387 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D07C849-B28F-4215-86F0-3546F332EBFE}|TestProject1\\TestProject1.csproj|c:\\college\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\mozaika\\testproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D07C849-B28F-4215-86F0-3546F332EBFE}|TestProject1\\TestProject1.csproj|solutionrelative:testproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D07C849-B28F-4215-86F0-3546F332EBFE}|TestProject1\\TestProject1.csproj|c:\\college\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\mozaika\\testproject1\\testproject1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3D07C849-B28F-4215-86F0-3546F332EBFE}|TestProject1\\TestProject1.csproj|solutionrelative:testproject1\\testproject1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|c:\\college\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\mozaika\\mozaika\\materialeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\materialeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\materialeditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\materialeditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\materialeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\materialeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\productioncalculatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\productioncalculatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\calculationvisualizationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\calculationvisualizationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\materialscalculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\materialscalculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\materialscalculationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\materialscalculationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\calculationvisualizationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\calculationvisualizationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\calculationvisualizationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\calculationvisualizationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\materialscalculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\materialscalculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\productioncalculatorform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\productioncalculatorform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\productioncalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\productioncalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\productioncalculatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\productioncalculatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED5B4CC-530E-4F40-8BD8-0A45B2BC739D}|mozaika\\mozaika.csproj|solutionrelative:mozaika\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TestProject1",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\TestProject1\\TestProject1.csproj",
+              "RelativeDocumentMoniker": "TestProject1\\TestProject1.csproj",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\TestProject1\\TestProject1.csproj",
+              "RelativeToolTip": "TestProject1\\TestProject1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-01T09:33:30.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\TestProject1\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "TestProject1\\UnitTest1.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\TestProject1\\UnitTest1.cs",
+              "RelativeToolTip": "TestProject1\\UnitTest1.cs",
+              "ViewState": "AgIAABUDAAAAAAAAAAAYwC4DAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:02:46.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MaterialEditForm.Designer.cs",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\MaterialEditForm.Designer.cs",
+              "RelativeDocumentMoniker": "mozaika\\MaterialEditForm.Designer.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\MaterialEditForm.Designer.cs",
+              "RelativeToolTip": "mozaika\\MaterialEditForm.Designer.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T11:04:59.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MaterialEditForm.cs",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\MaterialEditForm.cs",
+              "RelativeDocumentMoniker": "mozaika\\MaterialEditForm.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\MaterialEditForm.cs",
+              "RelativeToolTip": "mozaika\\MaterialEditForm.cs",
+              "ViewState": "AgIAAEkCAAAAAAAAAAAAwGACAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T11:04:58.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MaterialEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\MaterialEditForm.cs",
+              "RelativeDocumentMoniker": "mozaika\\MaterialEditForm.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\MaterialEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "mozaika\\MaterialEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T11:04:51.926Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\Form1.cs",
+              "RelativeDocumentMoniker": "mozaika\\Form1.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "mozaika\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:07:30.461Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\Form1.cs",
+              "RelativeDocumentMoniker": "mozaika\\Form1.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\Form1.cs",
+              "RelativeToolTip": "mozaika\\Form1.cs",
+              "ViewState": "AgIAAA0EAAAAAAAAAAA1wCYEAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:07:41.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\LoginForm.cs",
+              "RelativeDocumentMoniker": "mozaika\\LoginForm.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\LoginForm.cs",
+              "RelativeToolTip": "mozaika\\LoginForm.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAAHwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:17:41.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CalculationVisualizationForm.cs",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\CalculationVisualizationForm.cs",
+              "RelativeDocumentMoniker": "mozaika\\CalculationVisualizationForm.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\CalculationVisualizationForm.cs",
+              "RelativeToolTip": "mozaika\\CalculationVisualizationForm.cs",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAAwNYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:02:05.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MaterialsCalculationForm.cs",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\MaterialsCalculationForm.cs",
+              "RelativeDocumentMoniker": "mozaika\\MaterialsCalculationForm.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\MaterialsCalculationForm.cs",
+              "RelativeToolTip": "mozaika\\MaterialsCalculationForm.cs",
+              "ViewState": "AgIAAB0BAAAAAAAAAADwvzoBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:10:57.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductionCalculatorForm.cs",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\ProductionCalculatorForm.cs",
+              "RelativeDocumentMoniker": "mozaika\\ProductionCalculatorForm.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\ProductionCalculatorForm.cs",
+              "RelativeToolTip": "mozaika\\ProductionCalculatorForm.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAcwD4BAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T07:28:40.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CalculationVisualizationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\CalculationVisualizationForm.cs",
+              "RelativeDocumentMoniker": "mozaika\\CalculationVisualizationForm.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\CalculationVisualizationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "mozaika\\CalculationVisualizationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:01:55.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CalculationVisualizationForm.Designer.cs",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\CalculationVisualizationForm.Designer.cs",
+              "RelativeDocumentMoniker": "mozaika\\CalculationVisualizationForm.Designer.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\CalculationVisualizationForm.Designer.cs",
+              "RelativeToolTip": "mozaika\\CalculationVisualizationForm.Designer.cs",
+              "ViewState": "AgIAAJcBAAAAAAAAAAAQwKsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:02:02.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MaterialsCalculationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\MaterialsCalculationForm.cs",
+              "RelativeDocumentMoniker": "mozaika\\MaterialsCalculationForm.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\MaterialsCalculationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "mozaika\\MaterialsCalculationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:10:49.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MaterialsCalculationForm.Designer.cs",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\MaterialsCalculationForm.Designer.cs",
+              "RelativeDocumentMoniker": "mozaika\\MaterialsCalculationForm.Designer.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\MaterialsCalculationForm.Designer.cs",
+              "RelativeToolTip": "mozaika\\MaterialsCalculationForm.Designer.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAlwNwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:10:54.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "mozaika\\LoginForm.Designer.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\LoginForm.Designer.cs",
+              "RelativeToolTip": "mozaika\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAowMUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:17:45.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\LoginForm.cs",
+              "RelativeDocumentMoniker": "mozaika\\LoginForm.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "mozaika\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:16:23.26Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductionCalculatorForm.Designer.cs",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\ProductionCalculatorForm.Designer.cs",
+              "RelativeDocumentMoniker": "mozaika\\ProductionCalculatorForm.Designer.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\ProductionCalculatorForm.Designer.cs",
+              "RelativeToolTip": "mozaika\\ProductionCalculatorForm.Designer.cs",
+              "ViewState": "AgIAALABAAAAAAAAAAAowMwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T07:28:35.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductionCalculator.cs",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\ProductionCalculator.cs",
+              "RelativeDocumentMoniker": "mozaika\\ProductionCalculator.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\ProductionCalculator.cs",
+              "RelativeToolTip": "mozaika\\ProductionCalculator.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAkwEcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T07:28:16.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "mozaika\\Form1.Designer.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\Form1.Designer.cs",
+              "RelativeToolTip": "mozaika\\Form1.Designer.cs",
+              "ViewState": "AgIAAAQCAAAAAAAAAAAYwBMCAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:08:03.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductionCalculatorForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\ProductionCalculatorForm.cs",
+              "RelativeDocumentMoniker": "mozaika\\ProductionCalculatorForm.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\ProductionCalculatorForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "mozaika\\ProductionCalculatorForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T07:27:11.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\Program.cs",
+              "RelativeDocumentMoniker": "mozaika\\Program.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\mozaika\\mozaika\\Program.cs",
+              "RelativeToolTip": "mozaika\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:08:50.698Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 957,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

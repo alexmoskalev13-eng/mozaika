@@ -1,0 +1,12 @@
+C:\college\4 КУРС\УП\mozaika\mozaika\bin\Debug\mozaika.exe.config
+C:\college\4 КУРС\УП\mozaika\mozaika\bin\Debug\mozaika.exe
+C:\college\4 КУРС\УП\mozaika\mozaika\bin\Debug\mozaika.pdb
+C:\college\4 КУРС\УП\mozaika\mozaika\obj\Debug\mozaika.csproj.AssemblyReference.cache
+C:\college\4 КУРС\УП\mozaika\mozaika\obj\Debug\mozaika.Properties.Resources.resources
+C:\college\4 КУРС\УП\mozaika\mozaika\obj\Debug\mozaika.csproj.GenerateResource.cache
+C:\college\4 КУРС\УП\mozaika\mozaika\obj\Debug\mozaika.csproj.CoreCompileInputs.cache
+C:\college\4 КУРС\УП\mozaika\mozaika\obj\Debug\mozaika.exe
+C:\college\4 КУРС\УП\mozaika\mozaika\obj\Debug\mozaika.pdb
+C:\college\4 КУРС\УП\mozaika\mozaika\obj\Debug\mozaika.Form1.resources
+C:\college\4 КУРС\УП\mozaika\mozaika\obj\Debug\mozaika.LoginForm.resources
+C:\college\4 КУРС\УП\mozaika\mozaika\obj\Debug\mozaika.CalculationVisualizationForm.resources

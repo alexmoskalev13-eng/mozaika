@@ -1,0 +1,6 @@
+user_id|employee_id|username|password_hash|role
+1|1|admin|$2a$10$admin123|Администратор
+2|2|manager|$2a$10$manager456|Менеджер
+3|3|analyst|$2a$10$analyst789|Аналитик
+4|4|master|$2a$10$master012|Мастер
+5|5|storekeeper|$2a$10$store345|Кладовщик
